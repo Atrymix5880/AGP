@@ -1,0 +1,12 @@
+{
+  "name": "Atrymix Games Pong",
+  "short_name": "AGP",
+  "description": "Pong arcade game by Atrymix Games",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080a0f",
+  "theme_color": "#080a0f",
+  "icons": []
+}
